@@ -1,0 +1,24 @@
+:root {
+  --bg-start: #fff0f5;
+  --bg-end: #ffe4ec;
+  --surface: #ffffff;
+  --border-pink: #ffb6c1;
+  --primary: #ff69b4;
+  --primary-soft: #ffc0cb;
+  --text: #6b4c5a;
+  --text-muted: #9a7a8a;
+  --lavender: #e6e6fa;
+  --mint: #b8f5d4;
+  --warning: #ff8fab;
+  --shadow: 0 8px 24px rgba(255, 105, 180, 0.18);
+  --radius-lg: 28px;
+  --radius-md: 20px;
+  --radius-sm: 14px;
+  --font-app: 'Baloo 2', 'Fredoka', system-ui, sans-serif;
+  --font-body: var(--font-app);
+  --font-display: var(--font-app);
+  --max-app-width: 480px;
+  --tab-bar-height: 72px;
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+}
