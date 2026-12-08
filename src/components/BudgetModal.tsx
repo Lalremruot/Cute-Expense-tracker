@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { useExpenseStore } from '../hooks/useExpenseStore'
+import { ModalPortal } from './ModalPortal'
 
 interface BudgetModalProps {
   open: boolean
@@ -37,6 +38,7 @@ export function BudgetModal({ open, onClose, forceFocus }: BudgetModalProps) {
   }
 
   return (
+    <ModalPortal>
     <div
       className="modal-backdrop"
       role="presentation"
@@ -91,5 +93,6 @@ export function BudgetModal({ open, onClose, forceFocus }: BudgetModalProps) {
         </form>
       </div>
     </div>
+    </ModalPortal>
   )
 }

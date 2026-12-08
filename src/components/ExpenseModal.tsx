@@ -4,6 +4,7 @@ import { useExpenseStore } from '../hooks/useExpenseStore'
 import type { CategoryId, ExpenseInput } from '../types'
 import { defaultDateForMonth } from '../utils/month'
 import { CategoryPicker } from './CategoryPicker'
+import { ModalPortal } from './ModalPortal'
 
 interface ExpenseModalProps {
   open: boolean
@@ -75,6 +76,7 @@ export function ExpenseModal({ open, editId, onClose }: ExpenseModalProps) {
   }
 
   return (
+    <ModalPortal>
     <div className="modal-backdrop" role="presentation" onClick={onClose}>
       <div
         className="modal"
@@ -145,5 +147,6 @@ export function ExpenseModal({ open, editId, onClose }: ExpenseModalProps) {
         </form>
       </div>
     </div>
+    </ModalPortal>
   )
 }

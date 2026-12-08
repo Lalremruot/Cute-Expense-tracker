@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { getGeminiApiKey, setGeminiApiKey } from '../services/apiKey'
+import { ModalPortal } from './ModalPortal'
 
 function keyFromEnv(): boolean {
   const v = import.meta.env.VITE_GEMINI_API_KEY
@@ -36,6 +37,7 @@ export function ApiKeyModal({ open, onClose, forceFocus }: ApiKeyModalProps) {
   }
 
   return (
+    <ModalPortal>
     <div
       className="modal-backdrop"
       role="presentation"
@@ -88,5 +90,6 @@ export function ApiKeyModal({ open, onClose, forceFocus }: ApiKeyModalProps) {
         </form>
       </div>
     </div>
+    </ModalPortal>
   )
 }

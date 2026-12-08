@@ -1,3 +1,5 @@
+import { ModalPortal } from './ModalPortal'
+
 interface ConfirmDialogProps {
   title: string
   message: string
@@ -14,6 +16,7 @@ export function ConfirmDialog({
   onCancel,
 }: ConfirmDialogProps) {
   return (
+    <ModalPortal>
     <div className="modal-backdrop" role="presentation" onClick={onCancel}>
       <div
         className="modal confirm-dialog"
@@ -35,5 +38,6 @@ export function ConfirmDialog({
         </div>
       </div>
     </div>
+    </ModalPortal>
   )
 }
